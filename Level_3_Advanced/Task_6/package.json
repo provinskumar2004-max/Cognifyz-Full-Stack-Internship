@@ -1,0 +1,18 @@
+{
+  "name": "cognifyz-task-6",
+  "version": "1.0.0",
+  "description": "Database Integration and User Authentication",
+  "main": "app.js",
+  "scripts": {
+    "start": "node app.js"
+  },
+  "dependencies": {
+    "bcryptjs": "^3.0.2",
+    "connect-mongo": "^5.1.0",
+    "dotenv": "^16.4.7",
+    "ejs": "^3.1.10",
+    "express": "^5.1.0",
+    "express-session": "^1.18.1",
+    "mongoose": "^8.12.1"
+  }
+}

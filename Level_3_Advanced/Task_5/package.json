@@ -1,0 +1,12 @@
+{
+  "name": "cognifyz-task-5",
+  "version": "1.0.0",
+  "description": "REST API Integration and Front-End Interaction",
+  "main": "app.js",
+  "scripts": {
+    "start": "node app.js"
+  },
+  "dependencies": {
+    "express": "^5.1.0"
+  }
+}

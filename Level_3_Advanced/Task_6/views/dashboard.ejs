@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Dashboard | SecureAuth</title>
+
+    <link rel="stylesheet" href="/css/style.css">
+</head>
+
+<body>
+
+    <nav class="dashboard-nav">
+
+        <h2>Secure<span>Auth</span></h2>
+
+        <form action="/logout" method="POST">
+            <button type="submit" class="logout-btn">
+                Logout
+            </button>
+        </form>
+
+    </nav>
+
+    <main class="dashboard-container">
+
+        <div class="welcome-card">
+
+            <div class="welcome-icon">✓</div>
+
+            <h1>Welcome, <%= user.name %>!</h1>
+
+            <p>You have successfully logged in.</p>
+
+            <div class="user-details">
+
+                <div class="detail-box">
+                    <span>Name</span>
+                    <strong><%= user.name %></strong>
+                </div>
+
+                <div class="detail-box">
+                    <span>Email</span>
+                    <strong><%= user.email %></strong>
+                </div>
+
+                <div class="detail-box">
+                    <span>Account Status</span>
+                    <strong class="active-status">Authenticated</strong>
+                </div>
+
+            </div>
+
+            <p class="secure-text">
+                Your dashboard is protected by session-based authentication.
+            </p>
+
+        </div>
+
+        <div class="feature-section">
+
+            <h2>Authentication Features</h2>
+
+            <div class="feature-grid">
+
+                <div class="feature-card">
+                    <h3>MongoDB</h3>
+                    <p>User data stored in database.</p>
+                </div>
+
+                <div class="feature-card">
+                    <h3>Password Hashing</h3>
+                    <p>Passwords protected using bcrypt.</p>
+                </div>
+
+                <div class="feature-card">
+                    <h3>Session Security</h3>
+                    <p>Authenticated user sessions.</p>
+                </div>
+
+            </div>
+
+        </div>
+
+    </main>
+
+    <footer>
+        <p>Developed for Cognifyz Technologies Internship</p>
+    </footer>
+
+</body>
+</html>
